@@ -1,4 +1,8 @@
-
+<!--
+| ![](gif1.gif) | ![](gif2.gif) | ![](gif3.gif) |
+|---------------|---------------|---------------|
+| ![](gif4.gif) | ![](gif5.gif) | ![](gif6.gif) |
+-->
 
 ![image](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3pyOWFuMXZ3eHp3MHhmcDl5b3d2MXdsaHhkNTV1NHpqeXlhd2x5eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Pu5F5t64WNKYE/giphy.gif)
 
@@ -22,4 +26,9 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+Hi, thanks for paying my website a visit. Since you are already here, let me introduce myself and walk you through my journey so far (and I keep this updated).
+
+My name is Pradyot. I love contributing to the Scientific Python ecosystems. It all started when I got selected as a Google Summer of Code mentee for a NumFOCUS project called PyBaMM. It was a great experience working with people from a Scientific background. Ever since I try to find ways I could be helpful around the community. Up recen
 -->
+
