@@ -1,4 +1,8 @@
-
+<!--
+| ![](gif1.gif) | ![](gif2.gif) | ![](gif3.gif) |
+|---------------|---------------|---------------|
+| ![](gif4.gif) | ![](gif5.gif) | ![](gif6.gif) |
+-->
 
 <img width="480" height="270" alt="Rick And Morty GIF by Adult Swim" src="https://github.com/user-attachments/assets/a146ca88-fa38-4e67-ba51-9592d45dc338" />
 
@@ -24,4 +28,9 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+Hi, thanks for paying my website a visit. Since you are already here, let me introduce myself and walk you through my journey so far (and I keep this updated).
+
+My name is Pradyot. I love contributing to the Scientific Python ecosystems. It all started when I got selected as a Google Summer of Code mentee for a NumFOCUS project called PyBaMM. It was a great experience working with people from a Scientific background. Ever since I try to find ways I could be helpful around the community. Up recen
 -->
+
